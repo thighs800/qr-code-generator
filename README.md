@@ -4,6 +4,8 @@
 Pythonのオブジェクト指向プログラミング（OOP）を学習しながら開発したQRコード生成Webアプリです。  
 Streamlitを使用して、シンプルで使いやすいインターフェースを提供します。
 
+**Live demo:** https://qr-code-generator-l9fe8kmqzrkj9z9gcfnbzp.streamlit.app
+
 ## 機能
 - [x] テキストQRコード生成
 - [x] URL QRコード生成  
